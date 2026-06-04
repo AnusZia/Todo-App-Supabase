@@ -29,7 +29,7 @@ async function addTodo(){
         console.log(error)
   }
   else {
-        alert("added success")
+        alert("added successfully")
   }
 
   
